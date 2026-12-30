@@ -13,6 +13,8 @@ Version 0.1 · 2026-12-30
 
 ### 界面 · Screenshots
 
+设备 UI 截图（480×800）。邮件、任务、联系人等页面里的名称、邮箱和正文已替换为示例内容。
+
 **设备 UI · 主屏（内网地址等已脱敏）**
 
 ![Device UI home](./screenshots/device-ui.png)
@@ -20,6 +22,18 @@ Version 0.1 · 2026-12-30
 **设备 UI · 应用**
 
 ![Device UI apps](./screenshots/device-apps.png)
+
+**设备 UI · 邮件**
+
+![Device UI mail](./screenshots/device-mail.png)
+
+**设备 UI · 任务**
+
+![Device UI tasks](./screenshots/device-tasks.png)
+
+**设备 UI · 联系人**
+
+![Device UI contacts](./screenshots/device-contacts.png)
 
 **设备 UI · 设置（WiFi 名称与内网地址已替换）**
 

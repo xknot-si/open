@@ -5,6 +5,17 @@
 A capability disclosure for the TARS agent, published before any code is open.
 Version 0.1 · 2026-12-30
 
+### 界面 · Screenshots
+
+**设备 UI（TARS 主屏，内网地址等已脱敏）**
+
+![Device UI](./screenshots/device-ui.png)
+
+**Web UI（内网 Web 登录页）**
+
+![Web UI](./screenshots/webui-login.png)
+
+
 Interface / 界面页: [`index.html`](./index.html)
 
 > Principle: say what is true today, mark what is not yet true, and keep the

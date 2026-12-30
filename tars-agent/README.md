@@ -21,7 +21,6 @@ Version 0.1 · 2026-12-30
 
 ![Web UI](./screenshots/webui-login.png)
 
-Interface page / 界面页: [`index.html`](./index.html)
 
 ---
 

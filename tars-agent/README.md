@@ -13,13 +13,29 @@ Version 0.1 · 2026-12-30
 
 ### 界面 · Screenshots
 
-**Device UI（TARS 主屏，内网地址等已脱敏）**
+**设备 UI · 主屏（内网地址等已脱敏）**
 
-![Device UI](./screenshots/device-ui.png)
+![Device UI home](./screenshots/device-ui.png)
 
-**Web UI（内网 Web 登录页）**
+**设备 UI · 应用**
 
-![Web UI](./screenshots/webui-login.png)
+![Device UI apps](./screenshots/device-apps.png)
+
+**设备 UI · 设置（WiFi 名称与内网地址已替换）**
+
+![Device UI settings](./screenshots/device-settings.png)
+
+**设备 UI · 感知（传感器读数）**
+
+![Device UI perception](./screenshots/device-perception.png)
+
+**设备 UI · 视觉（摄像头预览）**
+
+![Device UI vision](./screenshots/device-camera.png)
+
+**Web UI · 登录页**
+
+![Web UI login](./screenshots/webui-login.png)
 
 
 ---

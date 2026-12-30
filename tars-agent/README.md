@@ -5,6 +5,8 @@
 A capability disclosure for the TARS agent, published before any code is open.
 Version 0.1 · 2026-12-30
 
+Interface / 界面页: [`index.html`](./index.html)
+
 > Principle: say what is true today, mark what is not yet true, and keep the
 > boundary lines explicit. When code is released, every claim here should be
 > checkable against it.
